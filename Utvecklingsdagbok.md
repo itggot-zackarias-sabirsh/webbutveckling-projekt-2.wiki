@@ -7,4 +7,15 @@ Idag jag skissat färdigt i Adobe XD. Jag har även skapat filstrukturen för mi
 Inga problem hittills, det var lätt för mig att komma på idéer och jag visste hur jag skulle utföra dem.
 
 ### Vad ska jag göra nästa gång?
-Jag ska börja med boilerplate och sedan designa index.html för mobil.
+Jag ska börja med boilerplate och sedan designa index.html för mobil.'
+
+2018-12-20
+
+### Vad har gått bra? 
+Jag har varit väldigt produktiv idag. Jag har en helt funktionell filstruktur som använder stasis och jag har lärt mig hur man startar en live-server som uppdaterar stasis live. Jag gjorde några förbättringar till skissen och gjorde klart index.html för mobil.
+
+### Problem?
+Jag har haft lite problem med centrering. Problemet är att mina texter/bilder inte centrerade på samma sett beroende på vilka dimensioner mobilskärmen har. Jag tror att en del av problemet ligger i att jag använd px istället för % på vissa ställen. Jag använde även "transform(translate)" vilket även kan orsaka problemet. 
+
+### Vad ska jag göra nästa gång?
+Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag börja utveckla kalender.html.
