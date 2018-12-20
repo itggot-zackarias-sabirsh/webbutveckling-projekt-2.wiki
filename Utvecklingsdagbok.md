@@ -1,4 +1,4 @@
-# 2018-12-06
+## 2018-12-06
 
 ### Vad har gått bra? 
 Idag jag skissat färdigt i Adobe XD. Jag har även skapat filstrukturen för min hemsida.
@@ -9,7 +9,7 @@ Inga problem hittills, det var lätt för mig att komma på idéer och jag visst
 ### Vad ska jag göra nästa gång?
 Jag ska börja med boilerplate och sedan designa index.html för mobil.'
 
-# 2018-12-20
+## 2018-12-20
 
 ### Vad har gått bra? 
 Jag har varit väldigt produktiv idag. Jag har en helt funktionell filstruktur som använder stasis och jag har lärt mig hur man startar en live-server som uppdaterar stasis live. Jag gjorde några förbättringar till skissen och gjorde klart index.html för mobil.
