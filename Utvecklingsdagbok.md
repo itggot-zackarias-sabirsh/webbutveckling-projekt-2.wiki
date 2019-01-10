@@ -19,3 +19,14 @@ Jag har haft lite problem med centrering. Problemet är att mina texter/bilder i
 
 ### Vad ska jag göra nästa gång?
 Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag börja utveckla kalender.html.
+
+## 2019-01-10
+
+### Vad har gått bra? 
+Jag lyckades fixa problemet med centrering på index.html. Jag började även med kalender delen.
+
+### Problem?
+Inga stora problem mer än att kalenderluckorna hamnar ovanför sidan.
+
+### Vad ska jag göra nästa gång?
+Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag fortsätta utveckla kalender.html.
