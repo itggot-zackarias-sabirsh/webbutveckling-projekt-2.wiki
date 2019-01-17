@@ -30,3 +30,14 @@ Inga stora problem mer än att kalenderluckorna hamnar ovanför sidan.
 
 ### Vad ska jag göra nästa gång?
 Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag fortsätta utveckla kalender.html.
+
+## 2019-01-17
+
+### Vad har gått bra? 
+Jag har lyckats fixa så att luckorna hamnar på rätt plats oavsett mobil enhet, kalender delen är därmed mestadels klar. Det som är kvar är Javascriptkoden.
+
+### Problem?
+Javascripten har jag börjat lite smått med och jag har ett problem. Eftersom jag använder mig av stasis och layout så kan jag inte linka till js documentet på samma sida som jag skriver "onclick" osv. Detta gör att jag inte får någon syntax-highlight osv. Det gör det väldigt svårt att skriva.
+
+### Vad ska jag göra nästa gång?
+Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag fortsätta utveckla kalender.html. kanske börja implementera minigamet.
