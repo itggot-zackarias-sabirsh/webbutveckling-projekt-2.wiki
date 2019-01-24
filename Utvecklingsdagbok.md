@@ -41,3 +41,25 @@ Javascripten har jag börjat lite smått med och jag har ett problem. Eftersom j
 
 ### Vad ska jag göra nästa gång?
 Jag ska försöka åtgärda problemet ovanför. Utöver det ska jag fortsätta utveckla kalender.html. kanske börja implementera minigamet.
+
+## 2019-01-23
+
+### Vad har gått bra? 
+Jag jobbade inte så länge, det var ungefär 30 min hemma. Jag stilade index sidan och la till en instruktionstext.
+
+### Problem?
+Inga problem då jag visste vad jag skulle göra och hur jag skulle göra det.
+
+### Vad ska jag göra nästa gång?
+Jag ska försöka åtgärda problemet göra klart kalender.html om det går, det är en rätt så komplicerad sida javascriptmässigt så får se om det går att bli klar.
+
+## 2019-01-24
+
+### Vad har gått bra? 
+Väldigt produktiv lektion. Jag implementerade all javascript som krävs på kalendersidan, det som återstår nu är att ge luckorna unikt innehåll. Med hjälp av Davids hjälp lärde jag hur man kan skriva ut et javascript event i consolen för att få reda på information som kan hjälpa en att utveckla.
+
+### Problem?
+Inga stora problem, jag tyckte att jag hade väldigt bra flyt i dagens lektion.
+
+### Vad ska jag göra nästa gång?
+Jag ska försöka få in unikt innehåll i alla luckor om jag har tid och i mån av tid även implemntera minigamet.
