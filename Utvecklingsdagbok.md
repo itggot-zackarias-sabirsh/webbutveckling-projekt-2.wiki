@@ -75,3 +75,15 @@ Största problemet jag stötte på var att jag nu har 24 If-satser, det blev gan
 ### Vad ska jag göra nästa gång?
 Främst börja med desktop-mode. Jag ska även försöka fixa så att kalendern blir kronologisk. För att göra det tänker jag att jag skapar er variabel i, som ökas till nästa event.target.id varje gång man klickar på en lucka. Säg att man klickar på lucka 1, då i = 1, så ändras i till 2. På detta sättet måste man öppna dem i ordning.
 
+## 2019-01-27
+
+### Vad har gått bra? 
+Jag minskade mängden upprepad kod och lyckades göra så att luckorna måste öppnas i ordning. Jag gjorde ungefär som jag skrev i förra inlägget förutom att jag kapade ner på en del av den upprepande koden.
+
+### Problem?
+Jag hade ett jättejobbigt problem som var att jag inte kunde jämföra event.target.id(en string) med en variabel(integer). Jag löste detta genom att skriva variabel.toString(), det funkar helt okej. Under detta passet bestämde jag mig även för att inte inkludera minigamet som från början var planen. Anledningen är helt enkelt att jag inte har tid.
+
+### Vad ska jag göra nästa gång?
+Det blir ingen nästa gång :(
+
+
