@@ -62,4 +62,16 @@ Väldigt produktiv lektion. Jag implementerade all javascript som krävs på kal
 Inga stora problem, jag tyckte att jag hade väldigt bra flyt i dagens lektion.
 
 ### Vad ska jag göra nästa gång?
-Jag ska försöka få in unikt innehåll i alla luckor om jag har tid och i mån av tid även implemntera minigamet.
+Jag ska försöka få in unikt innehåll i alla luckor om jag har tid och i mån av tid även implementera minigamet.
+
+## 2019-01-26
+
+### Vad har gått bra? 
+Jag lyckades skapa unikt innehåll i alla luckor genom att skapa en If-sats som kollar om event.target.id == "1", på det sättet kan man göra saker som bara kommer att ske för lucka 1.
+
+### Problem?
+Största problemet jag stötte på var att jag nu har 24 If-satser, det blev ganska mycket upprepad kod. Min kalender är lite felaktig på sättet att man kan öppna sista luckan direkt, jag vill försöka att förhindra det. 
+
+### Vad ska jag göra nästa gång?
+Främst börja med desktop-mode. Jag ska även försöka fixa så att kalendern blir kronologisk. För att göra det tänker jag att jag skapar er variabel i, som ökas till nästa event.target.id varje gång man klickar på en lucka. Säg att man klickar på lucka 1, då i = 1, så ändras i till 2. På detta sättet måste man öppna dem i ordning.
+
